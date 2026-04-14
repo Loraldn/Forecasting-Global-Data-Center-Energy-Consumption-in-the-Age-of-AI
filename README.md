@@ -102,16 +102,36 @@ pip install -r requirements.txt
 ## Requirements
 
 ```
+# AI Data Center Energy Forecast - Dependencies
+# Install: pip install -r requirements.txt
+
+# Data manipulation
 pandas>=2.0
 numpy>=1.24
+
+# Machine learning
 scikit-learn>=1.3
 xgboost>=2.0
+lightgbm>=4.0
+statsmodels>=0.14
+
+# Time series
 prophet>=1.1
+
+# Visualization
 matplotlib>=3.7
 seaborn>=0.12
 plotly>=5.15
+
+# Jupyter
 jupyter>=1.0
-statsmodels>=0.14
+notebook>=7.0
+ipykernel>=6.25
+
+# Utilities
+openpyxl>=3.1
+requests>=2.31
+tqdm>=4.65
 ```
 
 ## Key Findings
