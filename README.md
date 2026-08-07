@@ -157,8 +157,8 @@ tqdm>=4.65
 McGill University
 Faculty of Arts-Stat and Econ
 
-📧 [your.email@example.com]
-🔗 [LinkedIn](https://linkedin.com/in/your-profile)
+
+
 
 ---
 
